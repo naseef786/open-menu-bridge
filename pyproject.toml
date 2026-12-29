@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-menu-bridge"
+version = "0.1.0"
+description = "Convert merchant-owned menu data into an auditable marketplace import workbook"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["openpyxl>=3.1,<4"]
+keywords = ["menu", "marketplace", "restaurant", "import", "json-ld"]
+
+[project.scripts]
+open-menu-bridge = "open_menu_bridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
